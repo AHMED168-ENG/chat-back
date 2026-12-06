@@ -16,7 +16,7 @@
     "body-parser": "^2.2.0",
     "chalk": "^4.1.2",
     "chat-system": "file:",
-    "cors": "^2.8.5",
+    "cors": "^2.8.6",
     "dotenv": "^16.4.0",
     "express": "^4.17.1",
     "express-list-endpoints": "^7.1.1",
